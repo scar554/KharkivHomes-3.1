@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kharkiv Homes - Преміум рієлторські послуги у Харкові</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* COZY ORANGE THEME */
+        .hero-gradient {
+            background: linear-gradient(135deg, #ffb56b 0%, #ff8a3d 100%);
+        }
+
+        .glass-effect {
+            background: rgba(255, 245, 235, 0.25);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 230, 210, 0.4);
+        }
+
+        .floating-card {
+            background: #fff5eb;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 140, 60, 0.15);
+        }
+        .floating-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255, 140, 60, 0.25);
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #ffcf99 0%, #ff8a3d 100%);
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, #ffb56b 0%, #ff8a3d 100%);
+        }
+
+        body {
+            background-color: #fff8f0;
+        }
+
+        .orange-btn {
+            background-color: #ff8a3d;
+        }
+        .orange-btn:hover {
+            background-color: #ff9f60;
+        }
+
+        .hero-background {
+            background-image: url('pics/H5.jpeg'); /* Шлях до вашого зображення */
+            background-size: cover; /* Розтягує зображення, щоб воно повністю закрило блок */
+            background-position: center; /* Центрує зображення */
+            background-repeat: no-repeat; /* Вимикає повторення */
+        }
+    </style>
+</head>
+
+<body>
+
+        <header class="fixed w-full z-50">
+    <div class="container mx-auto px-3 sm:px-6 py-3 sm:py-4">
+        <div class="glass-effect shadow-lg rounded-2xl px-3 sm:px-6 py-2 sm:py-3 flex justify-between items-center">
+            <a href="index.html" class="text-lg sm:text-2xl font-bold text-gray-900">Kharkiv Homes</a>
+            <nav class="hidden lg:flex space-x-8">
+                <a href="index.html" class="text-gray-900 font-semibold border-b-2 border-yellow-300">Головна</a>
+                <a href="team.html" class="text-gray-900 hover:text-gray-200 font-medium">Команда</a>
+                <a href="contact.html" class="text-gray-900 hover:text-gray-200 font-medium">Контакти</a>
+            </nav>
+            
+            <div class="flex items-center space-x-2 sm:space-x-4">
+                <div class="relative">
+                    <button id="lang-toggle-button" class="text-gray-900 font-semibold px-2 sm:px-3 py-1 rounded-lg hover:bg-white transition-colors flex items-center text-xs sm:text-sm" aria-expanded="false" aria-controls="lang-dropdown-menu">
+                        UK <i class="fas fa-chevron-down text-xs ml-1 sm:ml-2"></i>
+                    </button>
+                    <div id="lang-dropdown-menu" class="absolute right-0 mt-2 w-24 bg-white rounded-lg shadow-xl transition-all duration-300 z-50 origin-top-right scale-95 opacity-0 hidden">
+                        <a href="index.html" class="block px-4 py-2 text-gray-800 hover:bg-orange-50 font-medium text-sm">UK</a>
+                        <a href="index_en.html" class="block px-4 py-2 text-gray-800 hover:bg-orange-50 font-medium text-sm">EN</a>
+                    </div>
+                </div>
+                <a href="tel:+380577123456" class="hidden sm:flex text-gray-900 hover:text-gray-200 font-semibold text-sm">
+                    <i class="fas fa-phone mr-2"></i><span class="hidden md:inline">+38 (057) 712-34-56</span>
+                </a>
+                <a href="tel:+380577123456" class="sm:hidden text-gray-900 hover:text-gray-200 font-semibold">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="contact.html" class="bg-white text-orange-600 px-3 sm:px-6 py-2 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm hover:bg-gray-100 transition-all whitespace-nowrap">
+                    Запит
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section id="home" class="hero-background relative text-white min-h-screen flex items-center pt-20">
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+    
+    <div class="container mx-auto px-3 sm:px-6 relative z-10">
+        <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+            
+            <div>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 leading-tight">
+                    Ваш ідеальний дім<br>
+                    <span class="text-yellow-200">у Харкові</span>
+                </h1>
+                <p class="text-base sm:text-lg md:text-xl mb-6 md:mb-8 text-gray-100">
+                    Затишний сервіс, надійна підтримка та найкращі об'єкти. Ми перетворюємо мрії про теплий дім у реальність.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 md:gap-4">
+                    <a href="contact.html" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-200 transition text-center">
+                        Знайти житло мрії
+                    </a>
+                    <a href="#services" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-200 transition text-center">
+                        Наші послуги
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative mt-6 md:mt-0">
+                <div class="floating-card rounded-2xl p-4 sm:p-6 text-gray-800 max-w-md mx-auto">
+                    <div class="text-center mb-4 sm:mb-6">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+                            <i class="fas fa-crown text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold mb-2">Ексклюзивний підбір</h3>
+                        <p class="text-gray-600 text-sm">Тільки найкращі об'єкти Харкова</p>
+                    </div>
+                    <div class="space-y-2 sm:space-y-3">
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>Особистий менеджер 24/7</span>
+                        </div>
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>Юридична гарантія</span>
+                        </div>
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>VIP-обслуговування</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="services" class="py-12 sm:py-16 md:py-20 bg-orange-50">
+        <div class="container mx-auto px-3 sm:px-6">
+
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-3 md:mb-4 text-orange-600">Ексклюзивні послуги</h2>
+                <p class="text-base sm:text-xl text-gray-700 max-w-2xl mx-auto px-2">Комплексний підхід до рішень у сфері нерухомості</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+
+                <a href="contact.html">
+                    <div class="floating-card rounded-2xl p-6 md:p-8 text-center cursor-pointer">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                            <i class="fas fa-home text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Продаж нерухомості</h3>
+                        <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">Максимальна вигода та безпека угоди</p>
+                    </div>
+                </a>
+
+                <a href="contact.html">
+                    <div class="floating-card rounded-2xl p-6 md:p-8 text-center">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                            <i class="fas fa-search text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Підбір житла</h3>
+                        <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">Знайдемо житло під ваші вимоги</p>
+                    </div>
+                </a>
+
+                <a href="contact.html">
+                 <div class="floating-card rounded-2xl p-6 md:p-8 text-center">
+                     <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                         <i class="fas fa-balance-scale text-2xl sm:text-3xl text-orange-600"></i>
+                     </div>
+                     <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Юридичний супровід</h3>
+                     <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">Повна юридична безпека</p>
+                 </div>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    
+
+    <section id="about" class="py-12 sm:py-16 md:py-20 bg-orange-50">
+        <div class="container mx-auto px-3 sm:px-6">
+            <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4 md:mb-6 text-orange-600">Kharkiv Homes — еталон якості</h2>
+                    <p class="text-base sm:text-lg text-gray-700 mb-4 md:mb-6">
+                        Ми створюємо комфортний шлях до купівлі або продажу нерухомості. Тільки чесність, прозорість та затишний підхід.
+                    </p>
+
+                    <div class="space-y-3 md:space-y-4">
+
+                        <div class="flex items-start">
+                            <div class="w-10 sm:w-12 h-10 sm:h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-3 md:mr-4 flex-shrink-0">
+                                <i class="fas fa-shield-alt text-orange-600 text-lg sm:text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base sm:text-xl font-bold mb-1 md:mb-2">Повна безпека</h4>
+                                <p class="text-gray-700 text-sm md:text-base">Юридичний захист кожної угоди</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-10 sm:w-12 h-10 sm:h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-3 md:mr-4 flex-shrink-0">
+                                <i class="fas fa-rocket text-orange-600 text-lg sm:text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base sm:text-xl font-bold mb-1 md:mb-2">Швидкість</h4>
+                                <p class="text-gray-700 text-sm md:text-base">Середній час угоди — 14 днів</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-10 sm:w-12 h-10 sm:h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-3 md:mr-4 flex-shrink-0">
+                                <i class="fas fa-gem text-orange-600 text-lg sm:text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base sm:text-xl font-bold mb-1 md:mb-2">Преміум сервіс</h4>
+                                <p class="text-gray-700 text-sm md:text-base">Індивідуальний підхід до кожного клієнта</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="relative mt-6 md:mt-0">
+                    <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?auto=format&fit=crop&w=800&q=80"
+                         class="rounded-2xl shadow-2xl w-full"
+                         alt="Современная квартира">
+                    <div class="absolute -bottom-4 sm:-bottom-6 -left-4 sm:-left-6 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 shadow-xl">
+                        <div class="flex items-center gap-2 sm:gap-4">
+                            <div class="w-10 sm:w-12 h-10 sm:h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-award text-orange-600 text-lg sm:text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="text-lg sm:text-2xl font-bold">Найкращий рієлтор</div>
+                                <div class="text-gray-600 text-xs sm:text-sm">Харків 2023–2024</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-12 sm:py-16 md:py-20 bg-orange-200 text-gray-900">
+        <div class="container mx-auto px-3 sm:px-6">
+
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-2 md:mb-4">Чому обирають нас</h2>
+                <p class="text-base sm:text-xl text-gray-700">Цифри, які говорять самі за себе</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+                <div class="stat-card rounded-2xl p-6 md:p-8 text-center text-white shadow-lg">
+                    <div class="text-4xl sm:text-5xl font-bold mb-3 md:mb-4">10+</div>
+                    <h3 class="text-lg sm:text-2xl font-bold mb-1 md:mb-2">Років досвіду</h3>
+                    <p class="text-white/80 text-sm md:text-base">Робота на ринку нерухомості</p>
+                </div>
+
+                <div class="stat-card rounded-2xl p-6 md:p-8 text-center text-white shadow-lg">
+                    <div class="text-4xl sm:text-5xl font-bold mb-3 md:mb-4">500+</div>
+                    <h3 class="text-lg sm:text-2xl font-bold mb-1 md:mb-2">Успішних угод</h3>
+                    <p class="text-white/80 text-sm md:text-base">Задоволені клієнти</p>
+                </div>
+
+                <div class="stat-card rounded-2xl p-6 md:p-8 text-center text-white shadow-lg">
+                    <div class="text-4xl sm:text-5xl font-bold mb-3 md:mb-4">24/7</div>
+                    <h3 class="text-lg sm:text-2xl font-bold mb-1 md:mb-2">Підтримка</h3>
+                    <p class="text-white/80 text-sm md:text-base">Завжди на зв'язку</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="py-12 sm:py-16 md:py-20 relative text-white" 
+         style="background-image: url('pics/H3.png'); 
+                background-size: cover; 
+                background-position: center;">
+    
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+    
+    <div class="container mx-auto px-3 sm:px-6 relative z-10">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-12 items-center">
+            
+            <div class="md:col-span-2 text-center md:text-left">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">Готові знайти свій ідеальний дім?</h2>
+                <p class="text-base sm:text-lg md:text-xl mb-6 md:mb-8 max-w-2xl mx-auto md:mx-0">Залиште заявку та отримайте безкоштовну консультацію</p>
+        
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-3 md:gap-4 max-w-sm mx-auto md:mx-0">
+                    <a href="tel:+380577123456" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-100 transition text-center">
+                        <i class="fas fa-phone mr-2"></i>Зателефонувати
+                    </a>
+                    <a href="contact.html" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-100 transition text-center">
+                        Замовити консультацію
+                    </a>
+                </div>
+            </div>
+
+            </div>
+    </div>
+</section>
+
+    <footer class="bg-orange-200 text-gray-900 py-8 sm:py-12">
+        <div class="container mx-auto px-3 sm:px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-bold mb-3 md:mb-4 text-gray-900">Kharkiv Homes</h3>
+                    <p class="text-gray-700 mb-3 md:mb-4 text-sm md:text-base">Преміум рієлторські послуги у Харкові. Ваш надійний партнер у світі нерухомості.</p>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-xl font-semibold mb-3 md:mb-4 border-b border-orange-600 pb-2">Швидкі посилання</h4>
+                    <ul class="space-y-2 text-gray-700 text-sm md:text-base">
+                        <li><a href="index.html" class="hover:text-orange-600 transition">Головна</a></li>
+                        <li><a href="team.html" class="hover:text-orange-600 transition">Команда</a></li>
+                       
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-xl font-semibold mb-3 md:mb-4 border-b border-orange-600 pb-2">Наші послуги</h4>
+                    <ul class="space-y-2 text-gray-700 text-sm md:text-base">
+                        <li><a href="index.html#services" class="hover:text-orange-600 transition">Продаж</a></li>
+                        <li><a href="index.html#services" class="hover:text-orange-600 transition">Купівля</a></li>
+                        <li><a href="index.html#services" class="hover:text-orange-600 transition">Оренда</a></li>
+                        <li><a href="index.html#services" class="hover:text-orange-600 transition">Юридичний супровід</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base sm:text-xl font-semibold mb-3 md:mb-4 border-b border-orange-600 pb-2">Зв'яжіться з нами</h4>
+                    <ul class="space-y-2 md:space-y-3 text-gray-700 text-sm md:text-base">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2 md:mr-3 text-orange-600"></i>
+                            +38 (057) 712-34-56
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 md:mr-3 text-orange-600"></i>
+                            info@kharkiv-homes.ua
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 md:mr-3 text-orange-600"></i>
+                            Харків, вул. Сумська, 25
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-orange-300 mt-6 md:mt-8 pt-6 md:pt-8 text-center text-gray-700 text-sm md:text-base">
+                <p>&copy; 2026 Kharkiv Homes. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const el = document.querySelector(this.getAttribute('href'));
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('glass-effect');
+            } else {
+                header.classList.add('glass-effect');
+            }
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.floating-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+        // LANGUAGE SWITCHER LOGIC (Click-to-Open)
+document.addEventListener('DOMContentLoaded', function() {
+    const button = document.getElementById('lang-toggle-button');
+    const menu = document.getElementById('lang-dropdown-menu');
+
+    if (button && menu) {
+        // Функция переключения состояния меню
+        const toggleMenu = (show) => {
+            const isHidden = menu.classList.contains('hidden');
+            const shouldShow = show !== undefined ? show : isHidden;
+
+            if (shouldShow) {
+                // Показать меню
+                menu.classList.remove('hidden');
+                setTimeout(() => {
+                    menu.classList.remove('opacity-0', 'scale-95');
+                    menu.classList.add('opacity-100', 'scale-100');
+                    button.setAttribute('aria-expanded', 'true');
+                }, 10); 
+            } else {
+                // Скрыть меню
+                menu.classList.add('opacity-0', 'scale-95');
+                menu.classList.remove('opacity-100', 'scale-100');
+                button.setAttribute('aria-expanded', 'false');
+                setTimeout(() => {
+                    menu.classList.add('hidden');
+                }, 300); // Ждем завершения CSS-перехода
+            }
+        };
+
+        // 1. Переключение по клику на кнопку
+        button.addEventListener('click', () => toggleMenu());
+
+        // 2. Закрытие при клике вне области
+        document.addEventListener('click', function(event) {
+            const isClickInside = menu.contains(event.target) || button.contains(event.target);
+            if (!isClickInside && !menu.classList.contains('hidden')) {
+                toggleMenu(false);
+            }
+        });
+
+        // 3. Закрытие при клике на ссылку в меню (опционально)
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => toggleMenu(false));
+        });
+    }
+});
+    </script>
+
+</body>
+</html>

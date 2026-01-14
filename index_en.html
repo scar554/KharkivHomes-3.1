@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kharkiv Homes - Premium Real Estate Services in Kharkiv</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #ffb56b 0%, #ff8a3d 100%); }
+        .glass-effect { background: rgba(255, 245, 235, 0.25); backdrop-filter: blur(10px); border: 1px solid rgba(255, 230, 210, 0.4); }
+        .floating-card { background: #fff5eb; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(255, 140, 60, 0.15); }
+        .floating-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(255, 140, 60, 0.25); }
+        .stat-card { background: linear-gradient(135deg, #ffcf99 0%, #ff8a3d 100%); }
+        .testimonial-card { background: linear-gradient(135deg, #ffb56b 0%, #ff8a3d 100%); }
+        body { background-color: #fff8f0; }
+        .hero-background { background-image: url('pics/H5.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat; }
+    </style>
+</head>
+
+<body>
+
+    <header class="fixed w-full z-50">
+    <div class="container mx-auto px-3 sm:px-6 py-3 sm:py-4">
+        <div class="glass-effect shadow-lg rounded-2xl px-3 sm:px-6 py-2 sm:py-3 flex justify-between items-center">
+            <a href="index.html" class="text-lg sm:text-2xl font-bold text-gray-900">Kharkiv Homes</a>
+            <nav class="hidden lg:flex space-x-8">
+                <a href="index_en.html" class="text-gray-900 font-semibold border-b-2 border-yellow-300">Home</a>
+                <a href="team_en.html" class="text-gray-900 hover:text-gray-200 font-medium">Team</a>
+                <a href="contact_en.html" class="text-gray-900 hover:text-gray-200 font-medium">Contact</a>
+            </nav>
+            
+            <div class="flex items-center space-x-2 sm:space-x-4">
+                <div class="relative">
+                    <button id="lang-toggle-button" class="text-gray-900 font-semibold px-2 sm:px-3 py-1 rounded-lg hover:bg-white transition-colors flex items-center text-xs sm:text-sm" aria-expanded="false" aria-controls="lang-dropdown-menu">
+                        EN <i class="fas fa-chevron-down text-xs ml-1 sm:ml-2"></i>
+                    </button>
+                    <div id="lang-dropdown-menu" class="absolute right-0 mt-2 w-24 bg-white rounded-lg shadow-xl transition-all duration-300 z-50 origin-top-right scale-95 opacity-0 hidden">
+                        <a href="index.html" class="block px-4 py-2 text-gray-800 hover:bg-orange-50 font-medium text-sm">UK</a>
+                        <a href="index_en.html" class="block px-4 py-2 text-gray-800 hover:bg-orange-50 font-medium text-sm">EN</a>
+                    </div>
+                </div>
+                <a href="tel:+380577123456" class="hidden sm:flex text-gray-900 hover:text-gray-200 font-semibold text-sm">
+                    <i class="fas fa-phone mr-2"></i><span class="hidden md:inline">+38 (057) 712-34-56</span>
+                </a>
+                <a href="tel:+380577123456" class="sm:hidden text-gray-900 hover:text-gray-200 font-semibold">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="contact_en.html" class="bg-white text-orange-600 px-3 sm:px-6 py-2 rounded-lg sm:rounded-xl font-semibold text-xs sm:text-sm hover:bg-gray-100 transition-all whitespace-nowrap">
+                    Request
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section id="home" class="hero-background relative text-white min-h-screen flex items-center pt-20">
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+    
+    <div class="container mx-auto px-3 sm:px-6 relative z-10">
+        <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-center">
+            
+            <div>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 leading-tight">
+                    Your Ideal Home<br>
+                    <span class="text-yellow-200">in Kharkiv</span>
+                </h1>
+                <p class="text-base sm:text-lg md:text-xl mb-6 md:mb-8 text-gray-100">
+                    Cozy service, reliable support, and the best properties. We turn dreams of a warm home into reality.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-3 md:gap-4">
+                    <a href="contact_en.html" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-200 transition text-center">
+                        Find Your Dream Home
+                    </a>
+                    <a href="#services" class="bg-white text-gray-700 px-6 sm:px-8 py-3 md:py-4 rounded-lg md:rounded-xl text-sm md:text-lg font-semibold hover:bg-gray-200 transition text-center">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative mt-6 md:mt-0">
+                <div class="floating-card rounded-2xl p-4 sm:p-6 text-gray-800 max-w-md mx-auto">
+                    <div class="text-center mb-4 sm:mb-6">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+                            <i class="fas fa-crown text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-2xl font-bold mb-2">Exclusive Selection</h3>
+                        <p class="text-gray-600 text-sm">Only the best properties in Kharkiv</p>
+                    </div>
+                    <div class="space-y-2 sm:space-y-3">
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>Personal Manager 24/7</span>
+                        </div>
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>Legal Guarantee</span>
+                        </div>
+                        <div class="flex items-center text-sm sm:text-base">
+                            <i class="fas fa-check text-orange-500 mr-3"></i>
+                            <span>VIP Service</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="services" class="py-12 sm:py-16 md:py-20 bg-orange-50">
+        <div class="container mx-auto px-3 sm:px-6">
+
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-3 md:mb-4 text-orange-600">Exclusive Services</h2>
+                <p class="text-base sm:text-xl text-gray-700 max-w-2xl mx-auto px-2">A comprehensive approach to real estate solutions</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+
+                <a href="contact_en.html">
+                    <div class="floating-card rounded-2xl p-6 md:p-8 text-center cursor-pointer">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                            <i class="fas fa-home text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Property Sale</h3>
+                        <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">Maximum profit and transaction security</p>
+                    </div>
+                </a>
+
+                <a href="contact_en.html">
+                    <div class="floating-card rounded-2xl p-6 md:p-8 text-center">
+                        <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                            <i class="fas fa-search text-2xl sm:text-3xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Property Search</h3>
+                        <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">We will find housing to meet your requirements</p>
+                    </div>
+                </a>
+
+                <a href="contact_en.html">
+                 <div class="floating-card rounded-2xl p-6 md:p-8 text-center">
+                     <div class="w-16 sm:w-20 h-16 sm:h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                         <i class="fas fa-balance-scale text-2xl sm:text-3xl text-orange-600"></i>
+                     </div>
+                     <h3 class="text-lg sm:text-2xl font-bold mb-3 md:mb-4">Legal Support</h3>
+                     <p class="text-gray-700 text-sm md:text-base mb-4 md:mb-6">Full legal security</p>
+                 </div>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="achievements" class="py-20 bg-orange-200 text-gray-900">
+        <div class="container mx-auto px-6">
+
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Why Choose Us</h2>
+                <p class="text-xl text-gray-700">Figures that speak for themselves</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="stat-card rounded-2xl p-8 text-center text-white shadow-lg">
+                    <div class="text-5xl font-bold mb-4">10+</div>
+                    <h3 class="text-2xl font-bold mb-2">Years of Experience</h3>
+                    <p class="text-white/80">Working in the real estate market</p>
+                </div>
+
+                <div class="stat-card rounded-2xl p-8 text-center text-white shadow-lg">
+                    <div class="text-5xl font-bold mb-4">500+</div>
+                    <h3 class="text-2xl font-bold mb-2">Successful Deals</h3>
+                    <p class="text-white/80">Satisfied customers</p>
+                </div>
+
+                <div class="stat-card rounded-2xl p-8 text-center text-white shadow-lg">
+                    <div class="text-5xl font-bold mb-4">24/7</div>
+                    <h3 class="text-2xl font-bold mb-2">Support</h3>
+                    <p class="text-white/80">Always in touch</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-orange-50">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+                <div>
+                    <h2 class="text-4xl font-bold mb-6 text-orange-600">Kharkiv Homes — The Standard of Quality</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        We create a comfortable path to buying or selling property. Only honesty, transparency, and a cozy approach.
+                    </p>
+
+                    <div class="space-y-4">
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-shield-alt text-orange-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Full Security</h4>
+                                <p class="text-gray-700">Legal protection for every transaction</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-rocket text-orange-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Speed</h4>
+                                <p class="text-gray-700">Average transaction time — 14 days</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mr-4">
+                                <i class="fas fa-gem text-orange-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">Premium Service</h4>
+                                <p class="text-gray-700">Individual approach to every client</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?auto=format&fit=crop&w=800&q=80"
+                         class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-6 shadow-xl">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-award text-orange-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">Best Realtor</div>
+                                <div class="text-gray-600">Kharkiv 2023–2024</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-20 bg-orange-50">
+        <div class="container mx-auto px-6">
+
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-orange-600">Client Testimonials</h2>
+                <p class="text-xl text-gray-700">Our clients are our best indicator of quality</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="testimonial-card text-white rounded-2xl p-8">
+                    <div class="flex items-center mb-6">
+                        <img src="pics/F3.jpeg" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Anna Kovalenko</div>
+                            <div class="text-white/80">Apartment Sale</div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4">"Sold the apartment 15% above market value!"</p>
+                    <div class="flex text-yellow-300">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-xl">
+                    <div class="flex items-center mb-6">
+                        <img src="pics/M2.jpeg" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Dmytro Shevchenko</div>
+                            <div class="text-gray-500">House Purchase</div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4 text-gray-700">
+                        "Found the ideal home in 3 weeks."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-xl">
+                    <div class="flex items-center mb-6">
+                        <img src="pics/F6.jpeg" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Olena Petrova</div>
+                            <div class="text-gray-500">Investments</div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4 text-gray-700">
+                        "ROI is 25% higher. Reliable team!"
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 relative text-white" 
+         style="background-image: url('pics/H3.png'); 
+                background-size: cover; 
+                background-position: center;">
+    
+    <div class="absolute inset-0 bg-black opacity-50"></div>
+    
+    <div class="container mx-auto px-6 relative z-10">
+        <div class="grid lg:grid-cols-3 gap-12 items-center">
+            
+            <div class="lg:col-span-2 text-center lg:text-left">
+                <h2 class="text-4xl font-bold mb-6">Ready to find your ideal home?</h2>
+                <p class="text-xl mb-8 max-w-2xl lg:max-w-full mx-auto lg:mx-0">Submit a request and get a free consultation</p>
+        
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 max-w-md mx-auto lg:mx-0">
+                    <a href="tel:+380577123456" class="bg-white text-gray-700 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition">
+                        <i class="fas fa-phone mr-2"></i>Call Us
+                    </a>
+                    <a href="contact_en.html" class="bg-white text-gray-700 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition">
+                        Request Consultation
+                    </a>
+                </div>
+            </div>
+
+            </div>
+    </div>
+</section>
+
+    <footer class="bg-orange-200 text-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Kharkiv Homes</h3>
+                    <p class="text-gray-700 mb-4">Premium real estate services in Kharkiv. Your trusted partner in the world of real estate.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 border-b border-orange-600 pb-2">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><a href="index_en.html" class="hover:text-orange-600 transition">Home</a></li>
+                        <li><a href="team_en.html" class="hover:text-orange-600 transition">Team</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 border-b border-orange-600 pb-2">Our Services</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><a href="index_en.html#services" class="hover:text-orange-600 transition">Sale</a></li>
+                        <li><a href="index_en.html#services" class="hover:text-orange-600 transition">Purchase</a></li>
+                        <li><a href="index_en.html#services" class="hover:text-orange-600 transition">Rental</a></li>
+                        <li><a href="index_en.html#services" class="hover:text-orange-600 transition">Legal Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 border-b border-orange-600 pb-2">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-orange-600"></i>
+                            +38 (057) 712-34-56
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-orange-600"></i>
+                            info@kharkiv-homes.ua
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3 text-orange-600"></i>
+                            Sumy St, 25, Kharkiv, Ukraine
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-orange-300 mt-8 pt-8 text-center text-gray-700">
+                <p>&copy; 2024 Kharkiv Homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const el = document.querySelector(this.getAttribute('href'));
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('glass-effect');
+            } else {
+                header.classList.add('glass-effect');
+            }
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.floating-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+
+        // LANGUAGE SWITCHER LOGIC
+        document.addEventListener('DOMContentLoaded', () => {
+            const langButtons = document.querySelectorAll('.lang-btn');
+            langButtons.forEach(btn => {
+                const isEnglish = btn.getAttribute('data-lang') === 'eng';
+                const currentFile = 'index_en.html'; 
+                
+                // Set active style
+                if (isEnglish) {
+                    btn.classList.add('bg-orange-600', 'text-white');
+                    btn.classList.remove('text-gray-700', 'hover:bg-orange-100');
+                } else {
+                    btn.classList.remove('bg-orange-600', 'text-white');
+                    btn.classList.add('text-gray-700', 'hover:bg-orange-100');
+                }
+                
+                // Set link
+                btn.href = isEnglish ? 'index_en.html' : 'index.html';
+            });
+
+            // Update navigation links to point to EN versions
+            document.querySelectorAll('nav a').forEach(link => {
+                if (!link.href.includes('_en.html') && !link.href.includes('#')) {
+                    link.href = link.href.replace('.html', '_en.html');
+                }
+            });
+        });
+    </script>
+    <script>
+        // ... Ваш существующий код (scroll effects, anchor listeners) ...
+
+        // НОВЫЙ КОД ДЛЯ ПЕРЕКЛЮЧАТЕЛЯ ЯЗЫКА
+        document.addEventListener('DOMContentLoaded', function() {
+            const button = document.getElementById('lang-toggle-button');
+            const menu = document.getElementById('lang-dropdown-menu');
+
+            if (button && menu) {
+                // Функция переключения
+                button.addEventListener('click', function() {
+                    const isHidden = menu.classList.contains('hidden');
+                    
+                    if (isHidden) {
+                        // Показать меню
+                        menu.classList.remove('hidden');
+                        setTimeout(() => {
+                            menu.classList.remove('opacity-0', 'scale-95');
+                            menu.classList.add('opacity-100', 'scale-100');
+                            button.setAttribute('aria-expanded', 'true');
+                        }, 10); 
+                    } else {
+                        // Скрыть меню
+                        menu.classList.add('opacity-0', 'scale-95');
+                        menu.classList.remove('opacity-100', 'scale-100');
+                        button.setAttribute('aria-expanded', 'false');
+                        setTimeout(() => {
+                            menu.classList.add('hidden');
+                        }, 300); // Ждем завершения CSS-перехода (300ms)
+                    }
+                });
+
+                // Закрыть дропдаун при клике вне его области
+                document.addEventListener('click', function(event) {
+                    // Если клик не внутри кнопки и не внутри самого меню
+                    if (!menu.contains(event.target) && !button.contains(event.target)) {
+                        if (!menu.classList.contains('hidden')) {
+                            menu.classList.add('opacity-0', 'scale-95');
+                            menu.classList.remove('opacity-100', 'scale-100');
+                            button.setAttribute('aria-expanded', 'false');
+                            setTimeout(() => {
+                                menu.classList.add('hidden');
+                            }, 300);
+                        }
+                    }
+                });
+            }
+        });
+        
+
+    </script>
+
+</body>
+</html>
